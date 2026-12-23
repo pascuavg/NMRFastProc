@@ -1,0 +1,8 @@
+python/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# portable-build files, shipped as a release download instead
+*.bat
+START HERE.txt

@@ -1,0 +1,52 @@
+{
+  "app_version": "1.0.0",
+  "nmrbaseline_settings": 1,
+  "note": "Red blood cell samples: window 0.022 / threshold 3.2, trough repair on, peak-shoulder repair on, break at the 7.70-7.63 contaminant",
+  "params": {
+    "clip_negative_noise": false,
+    "clip_sigma": 5.0,
+    "coarse_enabled": true,
+    "coarse_iterations": 25,
+    "coarse_lam_log10": 8.0,
+    "edge_trim_ppm": 0.3,
+    "fine_enabled": true,
+    "fine_knot_ppm": 0.25,
+    "fine_lam_log10": 0.0,
+    "method": "pspline",
+    "negative_guard_sigma": 0.0,
+    "negative_guard_width_ppm": 0.15,
+    "node_threshold": 3.2,
+    "node_trim_ppm": 0.004,
+    "node_window_ppm": 0.022,
+    "noise_window": 256,
+    "notes": "Red blood cell samples: window 0.022 / threshold 3.2, trough repair on, peak-shoulder repair on, break at the 7.70-7.63 contaminant",
+    "poly_order": 5,
+    "refine_iterations": 2,
+    "regions": [
+      {
+        "high": 7.706,
+        "kind": "break",
+        "low": 7.63,
+        "note": "contaminant"
+      }
+    ],
+    "repair_shoulders": true,
+    "repair_troughs": true,
+    "schema_version": 1,
+    "segment_width_ppm": 1.0,
+    "shoulder_core_ppm": 0.012,
+    "shoulder_depth_sigma": 2.5,
+    "shoulder_envelope_ppm": 0.015,
+    "shoulder_peak_sigma": 50.0,
+    "shoulder_span_ppm": 0.2,
+    "snip_width_ppm": 0.05,
+    "trough_depth_sigma": 6.0,
+    "trough_envelope_ppm": 0.03,
+    "trough_min_width_ppm": 0.02,
+    "water_center_ppm": 4.7,
+    "water_exclude": true,
+    "water_width_ppm": 0.3,
+    "zero_anchor": true
+  },
+  "saved_utc": "2026-08-23T05:47:50+00:00"
+}
